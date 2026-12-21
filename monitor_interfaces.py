@@ -20,6 +20,7 @@ logging.Formatter.converter = lambda *args: datetime.now(ZONA).timetuple()
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
+    force=True,  # en Colab el logging ya viene configurado; force lo reemplaza
 )
 log = logging.getLogger("monitor")
 
